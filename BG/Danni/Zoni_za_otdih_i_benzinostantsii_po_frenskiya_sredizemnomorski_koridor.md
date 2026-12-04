@@ -57,16 +57,6 @@
 | ☐ | Aire de la Via Julia Augusta | Alpes-Maritimes | Услуги, Esso и паркинг за камиони |  |
 | ☐ | Aire de la Riviera Française | Beausoleil / Menton | Последна голяма зона преди Италия; гориво и паркинг за камиони |  |
 
-## Полезни думи и изрази в отзивите
 
-- Френски: vol, volé, cambriolage, effraction, camion, poids lourd, remorque, bâche coupée, carburant, diesel, réservoir, cabine.
-
-- Английски: theft, stolen, robbery, break-in, truck, trailer, curtain cut, fuel, diesel, cab.
-
-- Испански: robo, robado, intento de robo, camión, remolque, lona cortada, combustible, cabina.
-
-- Италиански: furto, rubato, camion, autocarro, rimorchio, telone, carburante, cabina.
-
-**Методологична бележка:** отзивът е публично свидетелство, но сам по себе си не доказва, че описаното събитие се е случило. Записвайте датата, оригиналния текст и вида на превозното средство. Когато е възможно, сверявайте информацията с медии, Gendarmerie/Police, прокуратура или съдебно решение.
-
-**Източници за имената и услугите:** Google Maps и официалните страници на VINCI Autoroutes, проверени през август 2026 г. Списъкът е предназначен за ръчно търсене и не замества пълен официален опис на всички зони за отдих.
+**Методологична бележка:** 
+**Източници за имената и услугите:** 
