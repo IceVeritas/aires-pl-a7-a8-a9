@@ -18,7 +18,7 @@ Cada subdirectorio incluye, según disponibilidad:
 
 ## Libro de reseñas y PDF de referencia
 
-El libro maestro [BG_Public_Reviews_Dataset_Master_v4.0.xlsx](../../BG/Danni/BG_Public_Reviews_Dataset_Master_v4.0.xlsx) reúne reseñas extraídas de Google Maps, las respuestas públicas de las concesionarias y el análisis organizado por autopista. En la hoja `Datos`, según los nombres distintos de la columna `Aire`, aparecen 26 áreas para la A7, 34 para la A8 y 32 para la A9.
+El libro maestro [BG_Public_Reviews_Dataset_Master_v4.0.xlsx](../../https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/BG/Danni/README.mdBG_Public_Reviews_Dataset_Master_v4.0.xlsx) reúne reseñas extraídas de Google Maps, las respuestas públicas de las concesionarias y el análisis organizado por autopista. En la hoja `Datos`, según los nombres distintos de la columna `Aire`, aparecen 26 áreas para la A7, 34 para la A8 y 32 para la A9.
 
 Las reseñas con respuesta pública de la concesionaria son 35 en la A7, 43 en la A8 y 22 en la A9: 100 en total. El recuento incluye respuestas redactadas y excluye marcadores internos de clasificación.
 
