@@ -1,128 +1,129 @@
-**Versión: 1.0 · Fecha: 23 de octubre de 2026**
+# Hipótesis de trabajo e indicadores verificables
 
 ---
 
-## Hipótesis de trabajo e indicadores verificables
+Estas hipótesis son líneas de investigación abiertas. No son conclusiones definitivas, sino posibles explicaciones de las diferencias observadas entre las autopistas francesas, con especial atención al «corredor mediterráneo» (**A7, A8 y A9**).
 
-Las siguientes hipótesis constituyen líneas de investigación abiertas. No representan conclusiones, sino posibles explicaciones de las diferencias observadas entre distintos corredores de autopistas franceses , con especial atención a los corredores A7, A8 y A9.
+---
 
+### Hipótesis 1. Diferencias en las medidas de seguridad física
 
-### Hipótesis 1. Diferencias en medidas de seguridad física
-
-Algunas áreas podrían disponer de medidas de seguridad más eficaces que otras.
+Algunas áreas de servicio podrían tener medidas de seguridad más eficaces que otras.
 
 Indicadores verificables:
 
-- Nivel de iluminación observable.
-- Existencia de vallado perimetral.
-- Existencia de control de accesos.
-- Presencia de videovigilancia visible.
-- Existencia de certificación SSTPA, verificable mediante listados oficiales públicos o comunicaciones de la administración competente.
-- Número de plazas seguras disponibles.
+- Nivel de iluminación visible.
+- Existencia de un vallado perimetral.
+- Existencia de control de acceso.
+- Presencia visible de cámaras de vigilancia.
+- Certificación SSTPA, que se puede comprobar en listados públicos oficiales o comunicaciones de la administración competente.
+- Número de plazas de aparcamiento seguro disponibles.
 - Inversiones en seguridad anunciadas públicamente.
 
-### Hipótesis 2. Diferencias en vigilancia y respuesta operativa
+### Hipótesis 2. Diferencias en la vigilancia y la respuesta
 
-La frecuencia de incidentes podría verse afectada por diferencias en vigilancia preventiva o capacidad de respuesta.
+La frecuencia de los incidentes podría depender de las diferencias en la vigilancia preventiva o en la capacidad de respuesta.
 
 Indicadores verificables:
 
 - Presencia visible de patrullas.
-- Número de referencias a vigilancia en documentación pública.
-- Respuestas públicas documentadas de las concesionarias a incidentes comunicados por usuarios (sin que consten, en el conjunto actual, tiempos medios de respuesta cuantificados).
-- Protocolos de cooperación entre concesionarias y fuerzas de seguridad.
+- Número de referencias a la vigilancia en documentos públicos.
+- Respuestas públicas documentadas de las concesionarias a incidentes comunicados por usuarios (en el conjunto actual no se han calculado tiempos medios de respuesta).
+- Protocolos de cooperación entre las concesionarias y las fuerzas de seguridad.
 - Estadísticas oficiales disponibles.
 
-### Hipótesis 3. Diferencias en el perfil del tráfico
+### Hipótesis 3. Diferencias en el tipo de tráfico
 
-Algunas áreas podrían resultar más atractivas para la delincuencia debido al tipo de tráfico o mercancías presentes.
-
-Indicadores verificables:
-
-- Intensidad media diaria de tráfico pesado.
-- Proximidad a puertos, plataformas logísticas o pasos fronterizos.
-- Tipología predominante de mercancías transportadas.
-- Volumen de transporte internacional.
-
-### Hipótesis 4. Infraregistro de incidentes
-
-Las diferencias observadas podrían estar relacionadas con distintos niveles de denuncia o publicación de incidencias.
+Algunas áreas podrían atraer más delincuencia por el tipo de tráfico o de mercancías que circulan por ellas.
 
 Indicadores verificables:
 
-- Número de denuncias formales (*plaintes* o *mains courantes*) registradas, cuando existan datos oficiales.
-- Número de reseñas públicas relacionadas con incidentes (distintas de las denuncias formales).
-- Número de comunicaciones a concesionarias.
-- Diferencias observadas entre el volumen de reseñas públicas y los datos institucionales disponibles.
+- Intensidad media diaria del tráfico pesado.
+- Proximidad a puertos, centros logísticos o pasos fronterizos.
+- Tipos de mercancía que se transportan con más frecuencia.
+- Volumen del transporte internacional.
 
-### Hipótesis 5. Barreras lingüísticas y procesales
+### Hipótesis 4. Incidentes que no llegan a registrarse (cifra oculta)
 
-Las dificultades de comunicación podrían reducir el número de denuncias formales presentadas por conductores internacionales.
-
-Indicadores verificables:
-
-- Existencia de servicios de traducción.
-- Disponibilidad de formularios multilingües.
-- Referencias de usuarios a dificultades lingüísticas.
-- Documentación oficial sobre asistencia a víctimas extranjeras.
-
-### Hipótesis 6. Coordinación institucional insuficiente
-
-Podrían existir diferencias en la coordinación práctica entre los distintos actores implicados.
+Las diferencias observadas podrían deberse a que las denuncias o la publicación de incidentes varían según el lugar.
 
 Indicadores verificables:
 
-- Convenios de cooperación publicados.
-- Planes de seguridad conjuntos.
+- Número de denuncias oficiales registradas (*plaintes* o *mains courantes*), cuando haya datos oficiales.
+- Número de reseñas públicas sobre incidentes, aparte de las denuncias oficiales.
+- Número de avisos enviados a las concesionarias.
+- Diferencias entre el volumen de reseñas públicas y los datos institucionales disponibles.
+
+### Hipótesis 5. Barreras lingüísticas y de procedimiento
+
+Las dificultades de comunicación podrían hacer que los conductores internacionales presenten menos denuncias oficiales.
+
+Indicadores verificables:
+
+- Disponibilidad de servicios de traducción.
+- Disponibilidad de formularios en varios idiomas.
+- Reseñas que mencionen dificultades lingüísticas.
+- Documentación oficial sobre la asistencia a víctimas extranjeras.
+
+### Hipótesis 6. Falta de coordinación institucional
+
+La coordinación práctica entre las distintas partes implicadas podría variar de un lugar a otro.
+
+Indicadores verificables:
+
+- Acuerdos de cooperación publicados.
+- Planes conjuntos de seguridad.
 - Comunicados institucionales.
 - Actuaciones coordinadas documentadas.
-- Respuestas obtenidas mediante solicitudes de información.
+- Respuestas recibidas a solicitudes de información.
 
-### Hipótesis 7. Diferencias territoriales de gestión
+### Hipótesis 7. Diferencias territoriales en la gestión
 
-Las divergencias observadas podrían estar relacionadas con modelos distintos de gestión y supervisión.
+Las diferencias observadas podrían estar relacionadas con distintos modelos de gestión y supervisión.
 
 Indicadores verificables:
 
-- Concesionaria responsable.
-- Contrato de concesión ASF (versión consolidada de 15 de enero de 2024) y, en su caso, el de ESCOTA, como fuentes primarias de análisis de obligaciones y facultades.
+- Empresa concesionaria responsable.
+- Contrato de concesión de ASF (versión consolidada de 15 de enero de 2024) y, cuando corresponda, el de ESCOTA, como fuentes principales para analizar obligaciones y competencias.
 - Inversiones anunciadas.
 - Auditorías, inspecciones o informes públicos.
-- Intervenciones de organismos reguladores.
+- Actuaciones de los organismos reguladores.
 
-### Hipótesis 8. Percepción de ausencia de respuesta por parte de los usuarios
+### Hipótesis 8. Los usuarios perciben que no se responde a los incidentes
 
-Numerosas reseñas expresan insatisfacción respecto a la respuesta recibida tras determinados incidentes.
-
-Indicadores verificables:
-
-- Frecuencia de menciones a Policía o Gendarmería en las reseñas.
-- Frecuencia de menciones a denuncias no formalizadas.
-- Frecuencia de respuestas de las concesionarias.
-- Comparación entre expectativas expresadas por los usuarios y procedimientos institucionales disponibles.
-
-### Hipótesis 9. Relación entre inseguridad percibida y desarrollo de aparcamientos de pago
-
-La existencia de aparcamientos seguros de pago próximos a determinadas áreas de servicio podría constituir un factor relevante que merece análisis específico.
+Muchas reseñas expresan insatisfacción con la respuesta recibida después de ciertos incidentes.
 
 Indicadores verificables:
 
-- Distancia a aparcamientos privados seguros.
-- Evolución temporal de la oferta de aparcamientos de pago.
-- Existencia de certificación SSTPA o equivalente, verificable mediante listados oficiales públicos o comunicaciones de la administración competente.
-- Inversiones anunciadas en infraestructuras de estacionamiento.
-- Relación geográfica entre incidencias documentadas y oferta de estacionamiento seguro.
+- Frecuencia con que se menciona a la Policía o la Gendarmería en las reseñas.
+- Frecuencia con que se dice que no se presentó una denuncia oficial.
+- Frecuencia de las respuestas de las concesionarias.
+- Comparación entre lo que esperan los usuarios y los procedimientos institucionales disponibles.
+
+### Hipótesis 9. Relación entre la sensación de inseguridad y el aumento de los aparcamientos de pago
+
+La presencia de aparcamientos privados de pago y vigilados cerca de ciertas áreas de servicio podría ser un factor importante que conviene analizar por separado.
+
+Indicadores verificables:
+
+- Distancia a aparcamientos privados vigilados.
+- Evolución de la oferta de aparcamientos de pago.
+- Certificación SSTPA o equivalente, comprobable en listados públicos oficiales o comunicaciones de la administración competente.
+- Inversiones anunciadas en infraestructuras de aparcamiento.
+- Relación geográfica entre los incidentes documentados y la oferta de aparcamiento seguro.
 
 ---
 
 ## Nota metodológica
 
-La inclusión de estas hipótesis no implica la existencia de pruebas que las confirmen.
+Incluir estas hipótesis no significa que haya pruebas que las confirmen.
 
-Su finalidad es identificar posibles factores explicativos susceptibles de ser investigados mediante documentación pública, respuestas institucionales, estadísticas, contratos de concesión, comunicaciones oficiales y otras fuentes verificables.
+Su finalidad es señalar posibles factores que se pueden investigar mediante documentos públicos, respuestas institucionales, estadísticas, contratos de concesión, comunicados oficiales y otras fuentes verificables.
 
 ---
 
-> **Vinculación con el conjunto documental**  
-> Estas hipótesis se contrastarán prioritariamente con las siguientes fuentes documentales: el conjunto de reseñas clasificadas A/B, las respuestas públicas de las concesionarias, el contrato de concesión y la documentación normativa accesible, y las comunicaciones institucionales.  
-> Consultar la carpeta [Datos](../Datos/).
+> **Relación con el conjunto documental**
+> Estas hipótesis se contrastarán primero con las reseñas clasificadas A/B, las respuestas públicas de las concesionarias, el contrato de concesión, la normativa disponible y la correspondencia institucional.
+> Consulta la carpeta [Datos](../Datos/).
+
+**Versión: 1.0 · Fecha: 23 de octubre de 2026**
