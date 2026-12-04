@@ -3,65 +3,297 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>IceVeritas | Portal de examen independiente, documentación y análisis</title>
-       <link href="../bootstrap/css/bootstrap.css" rel="stylesheet">
+        <title>IceVeritas | Investigación independiente, documentación y análisis de la seguridad en Francia</title>
+        <link href="../bootstrap/css/bootstrap.css" rel="stylesheet">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
         <style>body { background-color: #f8f9fa; font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; } .hero-header { background: #142b45; color: #fff; } .card-project { transition: transform 0.2s, shadow 0.2s; border: none; } .card-project:hover { transform: translateY(-3px); box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15)!important; } .badge-status { font-size: 0.75rem; letter-spacing: 0.5px; } .lang-btn { text-decoration: none !important; color: rgba(255, 255, 255, 0.6); transition: color 0.2s; } .lang-btn:hover, .lang-btn.active { color: #ffffff !important; } h1, h2, h3, .lead { letter-spacing: -0.01em; }</style>
     </head>
-    </head>
-    <body>
-        <!-- CABECERA PRINCIPAL -->
-        <header class="hero-header py-5 mb-5 border-bottom border-primary border-4">
+    <body id="home" class="bg-opacity-25 bg-white">
+        <!-- HERO / HEADER PRINCIPAL -->
+        <header class="hero-header py-4 mb-5 border-bottom border-primary border-4">
             <div class="container">
-                <!-- Selector horizontal de idioma -->
+                <!-- Selector de idioma -->
                 <nav class="lang-selector-bar mb-3" aria-label="Selector de idioma">
-                    <a href="./BG/" class="lang-btn" title="Búlgaro"> <span class="lang-name font-monospace fw-bold">BG</span> </a>
+                    <a href="/BG/" class="lang-btn" title="Búlgaro"> <span class="lang-name font-monospace fw-bold">BG</span> </a>
                     <span class="lang-divider text-white-50 mx-1">|</span>
-                    <a href="./ES/" class="lang-btn active" title="Español"> <span class="lang-name font-monospace text-white-50">ES</span> </a>
+                    <a href="/ES/" class="lang-btn active" title="Español"> <span class="lang-name font-monospace text-white-50">ES</span> </a>
                     <span class="lang-divider text-white-50 mx-1">|</span>
-                    <a href="./RU/" class="lang-btn" title="Русский"> <span class="lang-name font-monospace text-white-50">RU</span> </a>
+                    <a href="/RU/" class="lang-btn" title="Ruso"> <span class="lang-name font-monospace text-white-50">RU</span> </a>
                 </nav>
+                <!-- Identidad del proyecto -->
                 <div class="row align-items-center">
-                    <div class="col-lg-10">
-                        <span class="badge bg-primary font-monospace mb-3 text-uppercase">IceVeritas Research Portal</span>
-                        <h1 class="display-6 mb-2 text-uppercase">EXAMEN INDEPENDIENTE, DOCUMENTACIÓN Y ANÁLISIS DE LA SEGURIDAD EN FRANCIA</h1>
-                        <p class="lead text-light mb-0 text-uppercase">CORREDOR MEDITERRÁNEO (A9 &middot; A7 &middot; A8) &#8212; ANÁLISIS OSINT, GARANTÍAS JURÍDICAS Y AUDITORÍA INSTITUCIONAL</p>
+                    <div class="col-12">
+                        <a href="https://icedux.art"> <span class="badge bg-primary mb-3 px-2 py-2 rounded-0 text-uppercase">
+                        IceVeritas Research Portal </span> </a>
+                        <h1 class="display-6 mb-2 text-uppercase">
+                    INVESTIGACIÓN INDEPENDIENTE, DOCUMENTACIÓN Y ANÁLISIS DE LA SEGURIDAD EN FRANCIA </h1>
+                        <p class="mb-3 small text-light text-uppercase">
+                    Corredor mediterráneo (A9 &middot; A7 &middot; A8)
+                    &#8212; análisis OSINT, garantías jurídicas y auditoría institucional </p>
                     </div>
                 </div>
+                <!-- Responsive navigation -->
+                <nav class="navbar navbar-expand-lg navbar-dark p-0" aria-label="Navegación principal">
+                    <!-- Botón hamburguesa para móviles -->
+                    <button class="navbar-toggler rounded-0 border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Abrir el menú">
+                        <span class="navbar-toggler-icon"></span>
+                        <span class="ms-2 small">MENÚ</span>
+                    </button>
+                    <!-- Elementos del menú -->
+                    <div class="collapse navbar-collapse" id="mainNavigation">
+                        <ul class="navbar-nav gap-lg-3 mt-3 mt-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#home" title="Página de inicio del proyecto IceVeritas">
+                            Inicio </a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#research" id="researchDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Investigación </a>
+                                <ul class="dropdown-menu rounded-0" aria-labelledby="researchDropdown">
+                                    <li>
+                                        <a class="dropdown-item" href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/ES/Metodologia/README.md" title="Metodología de la investigación">
+                Metodología </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/ES/Datos/README.md" title="Conjunto de datos y materiales documentados del proyecto IceVeritas">
+                            Repositorio de datos </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#documentation" title="Documentación, metodología y materiales jurídicos">
+                            Documentación </a>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
             </div>
         </header>
-        <main class="container mb-5">
-            <div class="row g-4">
-                <!-- PROYECTO 1: CORREDOR MEDITERRÁNEO (ACTIVO) -->
-                <div class="col-md-11">
-                    <div class="card h-100 shadow-sm card-project border-start border-4 border-primary">
-                        <div class="card-body d-flex flex-column p-4">
-                            <div class="d-flex justify-content-between align-items-center mb-3">
-                                <span class="badge bg-success text-uppercase font-monospace badge-status">PUBLICADO / ACTIVO</span>
-                                <small class="text-muted font-monospace">A9 · A7 · A8</small>
-                            </div>
-                            <h2 class="h4 fw-bold text-dark mb-2">Estudio de la seguridad en las autopistas del corredor mediterráneo — Francia (vehículos pesados)</h2>
-                            <p class="text-muted flex-grow-1">
-                            Investigación documental y análisis especializado de la seguridad de los conductores profesionales en las áreas de descanso y los aparcamientos para vehículos pesados del corredor mediterráneo en Francia. Documentación y preservación de evidencias conforme a los principios de la norma ISO/IEC 27037. </p>
-                            <hr class="my-3">
-                            <div class="d-flex justify-content-between align-items-center">
-                                <span class="small font-monospace text-secondary">Réf: AUD-AUTOROUTES</span>
-                                <a href="./aires-pl-mediterranean-corridor-fr/" class="btn btn-primary font-monospace fw-bold"> 
-                                ACCEDER AL PROYECTO &rarr; </a>
-                            </div>
+        <main class="bg-white container mb-5 shadow">
+            <!-- INTRODUCCIÓN Y CONTEXTO -->
+            <section id="research" class="mb-5">
+                <h2 class="border-bottom fw-bold h4 mb-3 p-4 pb-2 text-center text-dark text-uppercase">Incidentes en A9, A8 y A7: contexto y alcance de este estudio</h2>
+                <p>Los datos públicos y los testimonios de conductores internacionales apuntan a un patrón recurrente de incidentes en el corredor de transporte mediterráneo francés, en especial en las autopistas A7, A8 y A9. Los problemas de seguridad —robos de combustible, cortes de lonas, robos de carga e intrusiones en cabinas durante los descansos obligatorios— describen, sin lugar a dudas, un problema sistémico de infraestructura que requiere un análisis integral, en lugar de tratarse como una serie de incidentes aislados.</p>
+                <p><strong>Los riesgos para la seguridad no se limitan a los delitos concretos.</strong> Las condiciones de infraestructura y organización en las que se producen y repiten estos incidentes plantean preguntas más amplias sobre la prevención, el reparto de responsabilidades y la eficacia de los mecanismos de control existentes. La falta de iluminación adecuada, de protección perimetral y de videovigilancia, así como la ausencia de vigilancia física, son factores que merecen un estudio específico y sistemático.</p>
+                <p><strong>ICEVERITAS estudia estos fenómenos más allá de cada incidente individual.</strong> El enfoque se basa en una investigación independiente, documentación sistemática y comparación analítica de información pública (OSINT), fuentes documentales, <strong>requisitos normativos y actuaciones u omisiones institucionales.</strong></p>
+                <p>
+                    No todas las hipótesis pueden presentarse como hechos establecidos. Por ello, el análisis distingue entre circunstancias probadas, patrones identificados y cuestiones abiertas que requieren comprobaciones adicionales.</p>
+                <p>
+                    Cuando la documentación lo permita, los resultados podrán presentarse ante las instituciones nacionales y europeas competentes, incluidas ART y DGITM, para su revisión y para que actúen dentro de sus competencias.</p>
+                <div class="bg-white my-4 p-3 shadow-sm small">
+                    <p class="mb-1 text-dark"><strong>Líneas de actuación principales:</strong></p>
+                    <ul class="mb-0 text-secondary">
+                        <li class="text-dark">
+                            <strong>Hacer visible la delincuencia no denunciada:</strong> Registrar cada incidente para evitar que las zonas parezcan seguras por falta de datos.
+                        </li>
+                        <li class="text-dark">
+                            <strong>Garantías jurídicas:</strong> Admisión obligatoria de denuncias (art. 15-3 del Código de Procedimiento Penal francés) y derecho a intérprete (Directiva 2010/64/UE).
+                        </li>
+                        <li class="text-dark">
+                            <strong>Responsabilidad contractual:</strong> Exigir a las concesionarias (ASF / ESCOTA — VINCI Autoroutes) el cumplimiento del artículo 19 del Pliego de Condiciones.
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            <!-- DATOS ESTADÍSTICOS Y CONTEXTO -->
+            <section class="mb-5">
+                <h2 class="h4 fw-bold text-dark border-bottom pb-2 mb-3">Estadísticas del conjunto de datos públicos</h2>
+                <!-- Introducción -->
+                <p class="text-dark">A partir de la revisión sistemática y el análisis de 480 avisos documentados por conductores internacionales en el corredor mediterráneo (A7, A8 y A9, Francia), los <b>datos públicos recopilados muestran los siguientes indicadores principales:</b></p>
+                <!-- Cuatro indicadores principales -->
+                <div class="row g-3 font-monospace text-center mb-4">
+                    <div class="col-md-3">
+                        <div class="p-3 bg-white border rounded shadow-sm">
+                            <span class="display-6 fw-bold text-danger d-block">41.7%</span>
+                            <span class="small text-dark fw-semibold">Robo o intento de robo de combustible (200 avisos)</span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="p-3 bg-white border rounded shadow-sm">
+                            <span class="display-6 fw-bold text-warning d-block">36.9%</span>
+                            <span class="small text-dark fw-semibold">Uso o sospecha de gas incapacitante (177 avisos)</span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="p-3 bg-white border rounded shadow-sm">
+                            <span class="display-6 fw-bold text-primary d-block">16.5%</span>
+                            <span class="small text-dark fw-semibold">Entrada en cabina o cerradura forzada (79 avisos)</span>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="p-3 bg-white border rounded shadow-sm">
+                            <span class="display-6 fw-bold text-secondary d-block">14.8%</span>
+                            <span class="small text-dark fw-semibold">Lona cortada o robo de carga (71 avisos)</span>
                         </div>
                     </div>
                 </div>
-                <!-- PROYECTO 2: GOBERNANZA DIGITAL Y MODERACIÓN (EN PREPARACIÓN) -->
+                <!-- Presencia y respuesta de la Policía / Gendarmería -->
+                <div class="p-4 bg-white border rounded shadow-sm font-monospace mb-3">
+                    <div class="row align-items-center">
+                        <div class="col-md-3 text-center mb-3 mb-md-0">
+                            <span class="d-block display-6 fw-bold text-dark">19.0%</span>
+                            <span class="badge bg-secondary text-uppercase">91 avisos de 480</span>
+                        </div>
+                        <div class="col-md-9 border-start-md ps-md-4">
+                            <p class="small text-dark mb-0"> <strong>Presencia y respuesta de las fuerzas de seguridad (Policía / Gendarmería):</strong><br>
+                    En <strong>91 reseñas (19,0 %)</strong>, los conductores mencionan expresamente a las fuerzas de seguridad francesas:</p>
+                            <ul class="small text-muted mb-0">
+                                <li>
+                                    <strong>Contexto:</strong> Denuncias presentadas, llamadas a los teléfonos 17/112, respuesta tardía o recomendaciones de los propios agentes para que <span class="fw-bold">los conductores abandonen el área por falta de seguridad.</span>
+                                </li>
+                                <li>
+                                    <strong>Delincuencia no denunciada:</strong> La falta de registro oficial de más del 80 % restante de los incidentes distorsiona las <b>estadísticas oficiales que reciben los organismos supervisores (DGITM/ART)</b>.
+                                </li>
+                            </ul>
+                            <br>
+                            <p></p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Efectos personales y documentos -->
+                <div class="p-3 bg-white border rounded shadow-sm font-monospace">
+                    <div class="row align-items-center">
+                        <div class="col-md-3 mb-3 mb-md-0 text-center">
+                            <span class="display-6 fw-bold text-dark d-block">12.9%</span>
+                            <span class="badge bg-secondary text-uppercase">62 avisos de 480</span>
+                        </div>
+                        <div class="col-md-9 border-start-md ps-md-4">
+                            <p class="small text-dark mb-0"> <strong>Robo de efectos personales y documentos:</strong><br>
+                    En <strong>62 casos (12,9 %)</strong>, se robaron tarjetas bancarias, documentos personales, teléfonos móviles o dinero directamente de las cabinas mientras los conductores descansaban. </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="col-md-9 border-start-md ps-md-4">
+                <ul class="small text-muted mb-0">
+</ul>
             </div>
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Repositorio de datos públicos</h5>
+                    <p class="card-text">Datos públicos estructurados para analizar, documentar y seguir los incidentes y riesgos para la seguridad de los conductores profesionales en el corredor mediterráneo francés (A7, A8 y A9).</p>
+                    <br>
+                    <p class="small">El repositorio público del proyecto está disponible en GitHub</p>
+                    <a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/ES/Datos/README.md" class="btn btn-success">
+            Abrir el repositorio de datos </a>
+                </div>
+            </div>
+            </div>
+            </div>
+            </section>
+            </section>
+            <!-- ESTRUCTURA DE LA DOCUMENTACIÓN -->
+            <section id="documentation" class="border card mb-5 p-4 rounded shadow">
+                <h2 class="border-bottom fw-bold h4 mb-3 pb-2 text-center text-dark">Estructura del repositorio</h2>
+                <div class="table-responsive">
+                    <table class="table table-bordered align-middle font-monospace small">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Sección</th>
+                                <th class="text-center">Búlgaro</th>
+                                <th class="text-center">Español</th>
+                                <th class="text-center">Ruso</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Datos</strong></td>
+                                <td class="text-center"><a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/BG/Danni/README.md" class="btn btn-sm btn-outline-primary fw-bold" target="_blank">BG</a></td>
+                                <td class="text-center"><a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/ES/Datos/README.md" class="btn btn-sm btn-outline-secondary">ES</a></td>
+                                <td class="text-center"><a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/RU/Dannye/README.md" class="btn btn-sm btn-outline-secondary">RU</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Marco legal</strong></td>
+                                <td class="text-center"><a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/tree/Inicio/BG" class="btn btn-sm btn-outline-primary fw-bold">BG</a></td>
+                                <td class="text-center"><a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/ES/Legal/README.md" class="btn btn-sm btn-outline-secondary">ES</a></td>
+                                <td class="text-center"><a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/tree/Inicio/RU" class="btn btn-sm btn-outline-secondary">RU</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Correspondencia</strong></td>
+                                <td class="text-center"><a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/BG/Correspondentia/README.md" class="btn btn-sm btn-outline-primary fw-bold">BG</a></td>
+                                <td class="text-center"><a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/ES/Correspondencia/README.md" class="btn btn-sm btn-outline-secondary">ES</a></td>
+                                <td class="text-center"><a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/RU/Korrespondentsiya/README.md" class="btn btn-sm btn-outline-secondary">RU</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Metodología / Metodología</strong></td>
+                                <td class="text-center"><a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/BG/Metodologia/README.md" class="btn btn-sm btn-outline-primary fw-bold">BG</a></td>
+                                <td class="text-center"><a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/ES/Metodologia/README.md" class="btn btn-sm btn-outline-secondary">ES</a></td>
+                                <td class="text-center"><a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/RU/Metodologia/README.md" class="btn btn-sm btn-outline-secondary">RU</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <!-- CONTACTO Y APOYO -->
+            <section class="g-4 mb-5 row">
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm p-4 border-0 bg-white">
+                        <h3 class="h5 fw-bold text-dark mb-3">Instituciones competentes</h3>
+                        <ul class="list-unstyled small text-secondary font-monospace">
+                            <li class="mb-3">
+                                <strong class="text-dark">ART:</strong> Autoridad Reguladora del Transporte (Autorité de régulation des transports)
+                                <div class="ms-3 mt-1 text-muted">
+                                    <div>Sitio web: <a href="https://www.autorite-transports.fr" target="_blank" class="text-primary text-decoration-none">autorite-transports.fr</a>
+                                    </div>
+                                    <div>Correo electrónico: <a href="mailto:contact@autorite-transports.fr" class="text-primary text-decoration-none">contact@autorite-transports.fr</a>
+                                    </div>
+                                    <div>Dirección: 300 terrasse de l&apos;Arche, 92000 Nanterre, Francia</div>
+                                    <div>Teléfono: +33 (0)1 58 01 01 10</div>
+                                </div>
+                            </li>
+                            <li class="mb-2">
+                                <strong class="text-dark">DGITM:</strong> Dirección General de Infraestructuras, Transporte y Movilidad (Direction générale des infrastructures, des transports et des mobilités)
+                                <div class="ms-3 mt-1 text-muted">
+                                    <div>Sitio web: <a href="https://www.ecologie.gouv.fr/dgitm" target="_blank" class="text-primary text-decoration-none">ecologie.gouv.fr/dgitm</a>
+                                    </div>
+                                    <div>Correo electrónico: <a href="mailto:dgitm@developpement-durable.gouv.fr" class="text-primary text-decoration-none">dgitm@developpement-durable.gouv.fr</a>
+                                    </div>
+                                    <div>Dirección: Tour Séquoia, 92055 La Défense Cedex, Francia</div>
+                                    <div>Teléfono: +33 605610689</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="bg-white border-0 card h-100 p-4 shadow-sm">
+                        <h3 class="h5 fw-bold text-dark mb-3">Contacto y colaboración</h3>
+                        <p class="small text-muted font-monospace mb-1">Correo electrónico: <a href="mailto:icedux@icloud.com"><span>icedux@icloud.com</span></a></p>
+                        <p class="small text-muted font-monospace mb-0">WhatsApp: +33 653583521</p>
+                    </div>
+                </div>
+            </section>
         </main>
-        <!-- PIE DE PÁGINA INSTITUCIONAL -->
-        <footer class="bg-dark text-white-50 py-4 mt-auto border-top border-secondary">
-            <div class="container text-center font-monospace small">
-                <p class="mb-1">IceDux Research & OSINT Documentation Portal | Repositorio de acceso abierto</p>
-                <p class="mb-0"><a href="https://github.com/" class="text-light text-decoration-none" target="_blank">Repositorio de GitHub</a> · Documentación conforme a ISO/IEC 27037</p>
+        <!-- PIE INSTITUCIONAL -->
+        <footer class="bg-dark text-white-50 py-4">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row
+                    justify-content-between align-items-center
+                    gap-4">
+                    <!-- Bloque izquierdo: Observatorio -->
+                    <div class="text-center text-md-start">
+                        <p class="mb-2">
+                    Observatorio Documental IceDux ·
+                    Mediterranean Corridor A9 · A7 · A8 </p>
+                        <a href="https://github.com/IceVeritas/IceVeritas-Data-TIR-FR/" target="_blank" rel="noopener noreferrer" aria-label="IceVeritas Data Repository" class="link-light link-opacity-50-hover
+                          link-underline-opacity-50">
+                    Documentación abierta · Fuentes públicas · Repositorio de investigación </a>
+                    </div>
+                    <!-- Bloque derecho: GigaVeritas -->
+                    <div class="text-center text-md-end">
+                        <p class="mb-2 small text-uppercase text-white">
+                    Documentación técnica y metodología
+                    de preservación digital </p>
+                        <a href="https://github.com/IceVeritas/GigaVeritas-Digital-Evidence-Framework" target="_blank" rel="noopener noreferrer" class="text-decoration-none" aria-label="Consultar el repositorio GigaVeritas Digital Evidence Framework en GitHub"> <strong class="link-light small">
+                        GigaVeritas Digital Evidence Framework </strong> <span class="link-light ms-1">
+                        ↗ GitHub </span> </a>
+                        <p class="small text-white-50 mt-2 mb-0">
+                    Desarrollado por IceVeritas ·
+                    Integridad y trazabilidad de evidencias digitales </p>
+                    </div>
+                </div>
             </div>
         </footer>
     </body>
