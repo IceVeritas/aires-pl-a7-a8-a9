@@ -12,9 +12,21 @@ Cada subdirectorio incluye, según disponibilidad:
 
 ## Corredores
 
-- [A7](./A7/)
+- A7
 - [A8](./A8/)
-- [A9](./A9/)
+- A9
+
+## Libro de reseñas y PDF de referencia
+
+El libro maestro [BG_Public_Reviews_Dataset_Master_v4.0.xlsx](../../BG/Danni/BG_Public_Reviews_Dataset_Master_v4.0.xlsx) reúne reseñas extraídas de Google Maps, las respuestas públicas de las concesionarias y el análisis organizado por autopista. En la hoja `Datos`, según los nombres distintos de la columna `Aire`, aparecen 26 áreas para la A7, 34 para la A8 y 32 para la A9.
+
+Las reseñas con respuesta pública de la concesionaria son 35 en la A7, 43 en la A8 y 22 en la A9: 100 en total. El recuento incluye respuestas redactadas y excluye marcadores internos de clasificación.
+
+La hoja `Menciones_CSE` reúne las reseñas que mencionan cuerpos de seguridad, en particular la Policía Nacional y la Gendarmería.
+
+Para consultar el libro con comodidad, se recomienda descargarlo o abrirlo en el navegador con una sesión iniciada en Office/Microsoft 365; así resulta más fácil visualizarlo y navegar por sus hojas.
+
+El PDF de referencia [Reference_List_Service_Areas_A9_A7_A8_France.pdf](./Reference_List_Service_Areas_A9_A7_A8_France.pdf) contiene la lista de áreas y estaciones de servicio de las autopistas A7, A8 y A9 utilizada como referencia para la recopilación.
 
 ## Nota
 
