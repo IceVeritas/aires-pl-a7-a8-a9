@@ -130,23 +130,152 @@ footer {
         margin: 0 0 16px;
         padding: 9px 12px;
     }
+@media (max-width: 540px) {
+    .header-top {
+        min-height: 0;
+    }
+}
+  
+/* =========================================
+   CABECERA ICEVERITAS
+   ========================================= */
+
+.header-identity {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Fila superior: identidad e insignia ISO */
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1.5rem;
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+
+/* Logotipo */
+
+.ice-veritas-logo {
+    position: relative;
+    top: auto;
+    left: auto;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    max-width: 48%;
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 8px 12px;
+
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #d7e5eb;
+
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 4px;
+
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.ice-veritas-logo img {
+    display: block;
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* Insignia ISO */
+
+.iso-reference-badge {
+    position: relative;
+    top: auto;
+    right: auto;
+
+    display: block;
+    max-width: 48%;
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 8px 12px;
+
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    line-height: 1.35;
+    color: #d7e5eb;
+
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 4px;
+}
+
+.iso-reference-badge .iso-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.iso-reference-badge .iso-ref {
+    font-size: 13px;
+    color: #e2eaf0;
+    margin-top: 2px;
+}
+
+.iso-reference-badge .iso-operator {
+    font-size: 12px;
+    color: #d7e5eb;
+}
+
+.iso-reference-badge strong {
+    color: #fff;
+}
+
+/* Título principal */
+
+.header-identity h1 {
+    margin-top: 0.5rem;
+}
+
+/* =========================================
+   ADAPTACIÓN MÓVIL
+   ========================================= */
+
+@media (max-width: 540px) {
+
+    .header-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .ice-veritas-logo {
+        width: auto;
+        max-width: 100%;
+        padding: 9px 12px;
+    }
 
     .ice-veritas-logo img {
         width: 27px;
         height: 27px;
     }
 
-    .ice-veritas-logo .logo-title {
-        font-size: 11px;
-    }
-
     .iso-reference-badge {
-        position: static;
-        display: block;
         width: 100%;
         max-width: 100%;
         text-align: left;
-        margin: 0 0 16px;
         padding: 11px 12px;
         overflow-wrap: anywhere;
         line-height: 1.45;
@@ -160,6 +289,7 @@ footer {
     .iso-reference-badge .iso-ref,
     .iso-reference-badge .iso-operator {
         font-size: 11px;
-        overflow-wrap: anywhere;
     }
+}
+
 }
