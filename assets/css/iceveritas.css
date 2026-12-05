@@ -421,4 +421,60 @@ footer {
         color: red !important;
     }
 }
+
+/* =========================================
+   ICEVERITAS — MOBILE HEADER
+   ========================================= */
+
+@media screen and (max-width: 576px) {
+
+    .hero-header {
+        padding-top: 1rem !important;
+        padding-bottom: 1rem !important;
+        margin-bottom: 1.5rem !important;
+    }
+
+    /* Identidad del proyecto */
+    .hero-header .row > .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    /* Logotipo */
+    .hero-header .ice-veritas-logo {
+        padding: 7px 10px;
+        font-size: 0.78rem;
+    }
+
+    .hero-header .ice-veritas-logo img {
+        width: 28px;
+        height: 28px;
+    }
+
+    /* Título principal */
+    .hero-header h1.display-6 {
+        font-size: clamp(1.35rem, 5.2vw, 1.8rem) !important;
+        line-height: 1.2 !important;
+        letter-spacing: 0 !important;
+        margin-top: 0.75rem;
+        margin-bottom: 0.75rem !important;
+    }
+
+    /* Subtítulo */
+    .hero-header p.small {
+        font-size: 0.76rem !important;
+        line-height: 1.5 !important;
+        margin-bottom: 1rem !important;
+    }
+
+    /* Selector de idiomas */
+    .hero-header .lang-selector-bar {
+        margin-bottom: 0.75rem !important;
+    }
+
+    /* Botón de navegación */
+    .hero-header .navbar-toggler {
+        padding: 0.4rem 0.7rem;
+    }
+}
 }
