@@ -13,26 +13,115 @@
     </head>
 </head>
 <body id="home">
-  <header class="hero hero-header py-4 mb-5 border-bottom border-primary border-4">
+     <!-- HERO / HEADER PRINCIPAL -->
+<header class="hero-header py-4 mb-5 border-bottom border-primary border-4">
     <div class="container">
-      <nav class="d-flex gap-3 mb-4" aria-label="Выбор языка">
-        <a href="../BG/" title="Български">BG</a>
-        <a href="../ES/" title="Español">ES</a>
-        <a href="./" class="fw-bold" aria-current="page" title="Русский">RU</a>
-        <a class="ms-auto text-decoration-none" href="../">Главная сайта ↗</a>
-      </nav>
-      <span class="badge bg-primary rounded-0 mb-3">IceVeritas · документальный проект</span>
-      <h1 class="display-5 fw-semibold">Безопасность профессиональных водителей во Франции</h1>
-      <p class="lead mb-0">Средиземноморский коридор: автомагистрали A7, A8 и A9</p>
-      <nav class="d-flex flex-wrap gap-3 mt-4" aria-label="Разделы страницы">
-        <a href="#project">О проекте</a>
-        <a href="#materials">Материалы</a>
-        <a href="#approach">Как мы работаем</a>
-        <a href="#institutions">Организации</a>
-        <a href="#contacts">Контакты</a>
-      </nav>
+        <!-- Переключатель языка -->
+        <nav class="lang-selector-bar mb-3" aria-label="Выбор языка">
+            <a href="https://icedux.art/BG/" class="lang-btn active" title="Болгарский">
+                <span class="lang-name font-monospace fw-bold">BG</span>
+            </a>
+            <span class="lang-divider text-white-50 mx-1">|</span>
+            <a href="https://icedux.art/ES/" class="lang-btn" title="Испанский">
+                <span class="lang-name font-monospace text-white-50">ES</span>
+            </a>
+            <span class="lang-divider text-white-50 mx-1">|</span>
+            <a href="/" class="lang-btn" title="Русский">
+                <span class="lang-name font-monospace text-white-50">RU</span>
+            </a>
+        </nav>
+
+        <!-- Идентификация проекта -->
+        <div class="row align-items-center">
+            <div class="col-12">
+                <a href="https://icedux.art">
+                    <span class="badge bg-primary mb-3 px-2 py-2 rounded-0 text-uppercase">
+                        IceVeritas Research Portal
+                    </span>
+                </a>
+
+                <h1 class="display-6 mb-2 text-uppercase">
+                    НЕЗАВИСИМЫЙ АНАЛИЗ БЕЗОПАСНОСТИ И ИНСТИТУЦИОНАЛЬНОГО КОНТРОЛЯ В АВТОМОБИЛЬНОМ ТРАНСПОРТЕ
+                </h1>
+
+                <p class="mb-3 small text-light text-uppercase">
+                    Французский средиземноморский транспортный коридор (A9 &middot; A7 &middot; A8)
+                    &#8212; OSINT-анализ, правовые гарантии и институциональный аудит
+                </p>
+            </div>
+        </div>
+
+        <!-- Адаптивная навигация -->
+        <nav class="navbar navbar-expand-lg navbar-dark p-0" aria-label="Основная навигация">
+
+            <!-- Кнопка меню для мобильных устройств -->
+            <button class="navbar-toggler rounded-0 border-secondary"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavigation"
+                    aria-controls="mainNavigation"
+                    aria-expanded="false"
+                    aria-label="Открыть меню">
+
+                <span class="navbar-toggler-icon"></span>
+                <span class="ms-2 small">МЕНЮ</span>
+            </button>
+
+            <!-- Пункты меню -->
+            <div class="collapse navbar-collapse" id="mainNavigation">
+                <ul class="navbar-nav gap-lg-3 mt-3 mt-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                           href="#home"
+                           title="Главная страница проекта IceVeritas">
+                            Главная
+                        </a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle"
+                           href="#research"
+                           id="researchDropdown"
+                           role="button"
+                           data-bs-toggle="dropdown"
+                           aria-expanded="false">
+                            Исследование
+                        </a>
+
+                        <ul class="dropdown-menu rounded-0"
+                            aria-labelledby="researchDropdown">
+                            <li>
+                                <a class="dropdown-item"
+                                   href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/tree/Inicio/BG/Metodologia"
+                                   title="Методология исследования">
+                                    Методология
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/tree/Inicio/BG"
+                           title="Публичный репозиторий с документированными данными и материалами проекта IceVeritas">
+                            Репозиторий данных
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="#documentation"
+                           title="Документация, методология и правовые материалы">
+                            Документация
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </nav>
     </div>
-  </header>
+</header>
 
   <main class="container pb-5">
     <section id="project" class="card shadow-sm border-0 mb-4">
