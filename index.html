@@ -7,7 +7,13 @@
             Observatorio de Seguridad de Conductores Profesionales | Corredor Mediterráneo A9 · A7 · A8
 </title>
         <link href="assets/css/bootstrap.css" rel="stylesheet">
-        <style>body { background: #f8f9fa; font-family: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; } .hero-header { background: #142b45; color: #fff; } .language-card { transition: .2s; } .language-card:hover { transform: translateY(-3px); } .section-title { border-left: 4px solid #4a4b4c; padding-left: .75rem; } footer { border-top: 1px solid #495057; }</style>
+        <style>body { background: #f8f9fa; font-family: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color: #172033; } .hero-header { position:relative; background: linear-gradient(135deg,#1e293b 0%,#0f172a 100%); color: #fff; } .section-title { border-left: 4px solid #0d6efd; padding-left: .75rem; } .lang-btn { color: #e2e8f0; text-decoration: none; padding: .35rem .65rem; border-radius: .375rem; } .lang-btn:hover, .lang-btn.active { color: #fff; background: rgba(255,255,255,.12); } .card { border-radius: .6rem; } footer { border-top: 1px solid #495057; }
+.iso-reference-badge { position:absolute; top:30px; right:34px; text-align:right; font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace; line-height:1.35; color:#d7e5eb; background:rgba(255,255,255,0.05); padding:8px 12px; border-radius:4px; border:1px solid rgba(255,255,255,0.12); max-width:48%; }
+.iso-reference-badge .iso-title { display:block; font-size:11px; font-weight:700; letter-spacing:.08em; color:#fff; text-transform:uppercase; }
+.iso-reference-badge .iso-ref { display:block; font-size:13px; color:#e2eaf0; margin-top:2px; }
+.iso-reference-badge .iso-operator { display:block; font-size:12px; color:#d7e5eb; }
+.iso-reference-badge b,.iso-reference-badge strong { color:#fff; }
+@media(max-width:540px){ .iso-reference-badge { position:static; display:block; width:100%; max-width:100%; box-sizing:border-box; text-align:left; margin:0 0 16px; padding:11px 12px; overflow-wrap:anywhere; line-height:1.45; } .iso-reference-badge .iso-title { font-size:10px; line-height:1.4; } .iso-reference-badge .iso-ref,.iso-reference-badge .iso-operator { font-size:11px; overflow-wrap:anywhere; } }</style>
     </head>
     <body>
         <header class="hero-header py-5 mb-5 border-bottom border-primary border-4">
@@ -16,7 +22,7 @@
    class="d-inline-flex align-items-center gap-2 text-decoration-none">
 
 
-    <span class="badge bg-primary px-3 py-2 rounded-0 text-uppercase">    <img src="/assets/images/iceveritas_isotipo_transparente.png"
+    <span class="badge bg-primary px-2 py-2 rounded-0 text-uppercase">    <img src="/assets/images/iceveritas_isotipo_transparente.png"
          alt="IceVeritas"
          width="38"
          height="38"
