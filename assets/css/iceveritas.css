@@ -291,5 +291,33 @@ footer {
         font-size: 11px;
     }
 }
+/* Ajuste fino de cabecera IceVeritas */
+
+.hero-header {
+    padding-top: 1.25rem !important;
+    padding-bottom: 1.25rem !important;
+}
+
+.header-top {
+    margin-bottom: 0.75rem;
+    gap: 1.5rem;
+}
+
+.ice-veritas-logo {
+    padding: 7px 12px;
+}
+
+.iso-reference-badge {
+    padding: 7px 12px;
+}
+
+.header-identity h1 {
+    margin-top: 0.35rem;
+    margin-bottom: 0.5rem;
+}
+
+.header-identity {
+    margin-bottom: 0.5rem;
+}
 
 }
