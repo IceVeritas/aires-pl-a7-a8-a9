@@ -414,4 +414,11 @@ footer {
         font-size: 0.72rem;
     }
 }
+@media screen and (max-width: 576px) {
+    .hero-header h1 {
+        font-size: 24px !important;
+        line-height: 1.2 !important;
+        color: red !important;
+    }
+}
 }
