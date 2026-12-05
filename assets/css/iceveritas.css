@@ -418,7 +418,7 @@ footer {
     .hero-header h1 {
         font-size: 24px !important;
         line-height: 1.2 !important;
-        color: red !important;
+        color: rgb(245, 244, 244) !important;
     }
 }
 
