@@ -212,7 +212,9 @@ tempCodeRunnerFile.py
 
 # PyPI configuration file
 .pypirc
-
+tmp.html
+temporal.html
+old.html
 # Marimo
 marimo/_static/
 marimo/_lsp/
