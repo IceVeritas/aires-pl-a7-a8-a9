@@ -1,237 +1,208 @@
 <!doctype html>
 <html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Документы и материалы проекта о безопасности профессиональных водителей на автомагистралях A7, A8 и A9 во Франции.">
-  <title>Безопасность водителей во Франции | IceVeritas</title>
-<link href="../../assets/css/bootstrap.css" rel="stylesheet">
-<link href="../../assets/css/iceveritas.css" rel="stylesheet">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Документы и материалы проекта о безопасности профессиональных водителей на автомагистралях A7, A8 и A9 во Франции.">
+        <title>Безопасность водителей во Франции | IceVeritas</title>
+        <link href="../../assets/css/bootstrap.css" rel="stylesheet">
+        <link href="../../assets/css/iceveritas.css" rel="stylesheet">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
     </head>
-</head>
-<body id="home">
-     <!-- HERO / HEADER PRINCIPAL -->
-<header class="hero-header py-4 mb-5 border-bottom border-primary border-4">
-    <div class="container d-flex flex-column">
+    </head>
+    <body id="home">
+        <!-- HERO / HEADER PRINCIPAL -->
+        <header class="hero-header py-4 mb-5 border-bottom border-primary border-4">
+            <div class="container d-flex flex-column">
                 <!-- Selector de idioma -->
                 <nav class="lang-selector-bar mb-3 ms-auto" aria-label="Selector de idioma">
                     <a href="/BG/" class="lang-btn" title="Búlgaro"> <span class="lang-name font-monospace fw-bold">BG</span> </a>
                     <span class="lang-divider text-white-50 mx-1">|</span>
-                    <a href="/ES/" class="lang-btn " title="Español"> <span class="lang-name font-monospace text-white-50">ES</span> </a>
+                    <a href="/ES/" class="lang-btn active" title="Español"> <span class="lang-name font-monospace text-white-50">ES</span> </a>
                     <span class="lang-divider text-white-50 mx-1">|</span>
-                    <a href="/RU/" class="lang-btn active" title="Ruso"> <span class="lang-name font-monospace text-white-50">RU</span> </a>
+                    <a href="/RU/" class="lang-btn" title="Ruso"> <span class="lang-name font-monospace text-white-50">RU</span> </a>
                 </nav>
                 <!-- Identidad del proyecto -->
                 <div class="row align-items-center">
-                            <div class="container">
-                <a href="https://icedux.art"
-   class="d-inline-flex align-items-center gap-2 text-decoration-none">
-
-
-    <span class="ice-veritas-logo">    <img src="/assets/images/iceveritas_isotipo_transparente.png"
-         alt="IceVeritas"
-         width="38"
-         height="38"
-         class="flex-shrink-0">
-        IceVeritas Research Portal
-    </span>
-
-</a>
-
-                <h1 class="display-6 mb-2 text-uppercase">
-                    НЕЗАВИСИМЫЙ АНАЛИЗ БЕЗОПАСНОСТИ И ИНСТИТУЦИОНАЛЬНОГО КОНТРОЛЯ В АВТОМОБИЛЬНОМ ТРАНСПОРТЕ
-                </h1>
-
-                <p class="mb-3 small text-light text-uppercase">
+                    <div class="container font-monospace text-uppercase">
+                        <a href="https://icedux.art" class="d-inline-flex align-items-center gap-2 text-decoration-none"> <span class="ice-veritas-logo"> <img src="/assets/images/iceveritas_isotipo_transparente.png" alt="IceVeritas" width="38" height="38" class="flex-shrink-0">
+        IceVeritas Research Portal </span> </a>
+                        <h1 class="display-6 font-monospace mb-2 text-uppercase">
+                    НЕЗАВИСИМЫЙ АНАЛИЗ БЕЗОПАСНОСТИ И ИНСТИТУЦИОНАЛЬНОГО КОНТРОЛЯ В АВТОМОБИЛЬНОМ ТРАНСПОРТЕ </h1>
+                        <p class="font-monospace mb-3 small text-uppercase">
                     Французский средиземноморский транспортный коридор (A9 &middot; A7 &middot; A8)
-                    &#8212; OSINT-анализ, правовые гарантии и институциональный аудит
-                </p>
-            </div>
-        </div>
-
-        <!-- Адаптивная навигация -->
-        <nav class="navbar navbar-expand-lg navbar-dark p-0" aria-label="Основная навигация">
-
-            <!-- Кнопка меню для мобильных устройств -->
-            <button class="navbar-toggler rounded-0 border-secondary"
-                    type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#mainNavigation"
-                    aria-controls="mainNavigation"
-                    aria-expanded="false"
-                    aria-label="Открыть меню">
-
-                <span class="navbar-toggler-icon"></span>
-                <span class="ms-2 small">МЕНЮ</span>
-            </button>
-
-            <!-- Пункты меню -->
-            <div class="collapse navbar-collapse" id="mainNavigation">
-                <ul class="navbar-nav gap-lg-3 mt-3 mt-lg-0">
-
-                    <li class="nav-item">
-                        <a class="nav-link active"
-                           href="#home"
-                           title="Главная страница проекта IceVeritas">
-                            Главная
-                        </a>
-                    </li>
-
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle"
-                           href="#research"
-                           id="researchDropdown"
-                           role="button"
-                           data-bs-toggle="dropdown"
-                           aria-expanded="false">
-                            Исследование
-                        </a>
-
-                        <ul class="dropdown-menu rounded-0"
-                            aria-labelledby="researchDropdown">
-                            <li>
-                                <a class="dropdown-item"
-                                   href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/tree/Inicio/BG/Metodologia"
-                                   title="Методология исследования">
-                                    Методология
-                                </a>
+                    &#8212; OSINT-анализ, правовые гарантии и институциональный аудит </p>
+                    </div>
+                </div>
+                <!-- Адаптивная навигация -->
+                <nav class="navbar navbar-expand-lg navbar-dark p-0" aria-label="Основная навигация">
+                    <!-- Кнопка меню для мобильных устройств -->
+                    <button class="navbar-toggler rounded-0 border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Открыть меню">
+                        <span class="navbar-toggler-icon"></span>
+                        <span class="ms-2 small">МЕНЮ</span>
+                    </button>
+                    <!-- Пункты меню -->
+                    <div class="collapse navbar-collapse" id="mainNavigation">
+                        <ul class="navbar-nav gap-lg-3 mt-3 mt-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#" title="Главная страница проекта IceVeritas">
+                            Главная </a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#research" id="researchDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Исследование </a>
+                                <ul class="dropdown-menu rounded-0" aria-labelledby="researchDropdown">
+                                    <li>
+                                        <a class="dropdown-item" href="https://icedux.art/RU/Metodologia/" title="Методология исследования">
+                                    Методология </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/tree/Inicio/RU" title="Публичный репозиторий с документированными данными и материалами проекта IceVeritas" target="_blank">
+                            Репозиторий данных </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/tree/Inicio/RU/Dannye" title="Документация, методология и правовые материалы">
+                            Документация </a>
                             </li>
                         </ul>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link"
-                           href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/tree/Inicio/BG"
-                           title="Публичный репозиторий с документированными данными и материалами проекта IceVeritas">
-                            Репозиторий данных
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link"
-                           href="#documentation"
-                           title="Документация, методология и правовые материалы">
-                            Документация
-                        </a>
-                    </li>
-
-                </ul>
+                    </div>
+                </nav>
             </div>
-        </nav>
-    </div>
-</header>
-
-  <main class="container pb-5">
-    <section id="project" class="card shadow-sm border-0 mb-4">
-      <div class="card-body p-4 p-lg-5">
-        <h2 class="h3 section-title mb-4">О проекте</h2>
-        <p>Мы собираем документы и открытые сведения о безопасности профессиональных водителей на парковках и в зонах отдыха вдоль автомагистралей A7, A8 и A9 во Франции.</p>
-        <p>В центре внимания — сообщения о кражах топлива и груза, повреждении тентов, проникновениях в кабины и других рисках во время обязательного отдыха. Мы также смотрим на условия на самих стоянках: освещение, ограждения, видеонаблюдение и присутствие охраны.</p>
-        <p>Отзывы, официальные ответы, переписка и нормативные материалы помогают сохранить общую картину и понять, какие вопросы требуют дальнейшей проверки.</p>
-        <div class="soft-panel rounded p-3 p-lg-4 mt-4">
-          <strong>Простой принцип:</strong> документированные сведения можно сопоставлять и анализировать. Если оснований достаточно, материалы можно передать компетентным органам.
-        </div>
-      </div>
-    </section>
-
-    <section id="approach" class="card shadow-sm border-0 mb-5">
-      <div class="card-body p-4 p-lg-5">
-        <h2 class="h3 section-title mb-4">Как мы работаем</h2>
-        <p>Мы не считаем каждое сообщение окончательным доказательством. Важно отличать проверенные обстоятельства от повторяющихся тем и вопросов, для которых пока не хватает данных.</p>
-        <p>Материалы берутся из открытых источников, описываются и сверяются по контексту. Такой подход помогает заметить возможные общие проблемы, не выдавая предположение за установленный факт.</p>
-        <p class="mb-0">В полной версии проекта также описаны источники, ограничения анализа, сотрудничество и правовая тематика.</p>
-        <a class="btn btn-outline-primary mt-3" href="./README.md">Открыть README в Markdown</a>
-      </div>
-    </section>
-
-    <section id="materials" class="mb-5">
-      <h2 class="h3 section-title mb-4">Материалы проекта</h2>
-      <div class="row g-3">
-        <div class="col-md-6 col-xl-3">
-          <article class="card info-card h-100 shadow-sm">
-            <div class="card-body p-4">
-              <h3 class="h5">Данные</h3>
-              <p>Отзывы, собранные материалы и справочные документы по коридору A7, A8 и A9.</p>
-              <a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/RU/Dannye/README.md">Описание раздела</a><br>
-              <a href="./Dannye/Reference_List_Service_Areas_A9_A7_A8_France.pdf">Список зон отдыха и АЗС (PDF)</a>
+        </header>
+        <main class="container pb-5">
+            <section id="project" class="card shadow-sm border-0 mb-4">
+                <div class="card-body font-monospace p-4 p-lg-5">
+                    <h2 class="h3 section-title mb-4">О проекте</h2>
+                    <p>Мы собираем документы и открытые сведения о безопасности профессиональных водителей на парковках и в зонах отдыха вдоль автомагистралей A7, A8 и A9 во Франции.</p>
+                    <p>В центре внимания — сообщения о кражах топлива и груза, повреждении тентов, проникновениях в кабины и других рисках во время обязательного отдыха. Мы также смотрим на условия на самих стоянках: освещение, ограждения, видеонаблюдение и присутствие охраны.</p>
+                    <p>Отзывы, официальные ответы, переписка и нормативные материалы помогают сохранить общую картину и понять, какие вопросы требуют дальнейшей проверки.</p>
+                    <div class="soft-panel rounded p-3 p-lg-4 mt-4">
+                        <strong>Простой принцип:</strong> документированные сведения можно сопоставлять и анализировать. Если оснований достаточно, материалы можно передать компетентным органам.
+                    </div>
+                </div>
+            </section>
+            <section id="approach" class="card shadow-sm border-0 mb-5">
+                <div class="card-body font-monospace p-4 p-lg-5">
+                    <h2 class="h3 section-title mb-4">Как мы работаем</h2>
+                    <p>Мы не считаем каждое сообщение окончательным доказательством. Важно отличать проверенные обстоятельства от повторяющихся тем и вопросов, для которых пока не хватает данных.</p>
+                    <p>Материалы берутся из открытых источников, описываются и сверяются по контексту. Такой подход помогает заметить возможные общие проблемы, не выдавая предположение за установленный факт.</p>
+                    <p class="mb-0">В полной версии проекта также описаны источники, ограничения анализа, сотрудничество и правовая тематика.</p>
+                    <a class="btn btn-outline-primary mt-3" href="./README.md">Открыть README в Markdown</a>
+                </div>
+            </section>
+            <section id="materials" class="mb-5">
+                <h2 class="h3 section-title mb-4">Материалы проекта</h2>
+                <div class="row g-3">
+                    <div class="col-md-6 col-xl-3">
+                        <article class="card info-card h-100 shadow-sm">
+                            <div class="card-body font-monospace p-4">
+                                <h3 class="h5">Данные</h3>
+                                <p>Отзывы, собранные материалы и справочные документы по коридору A7, A8 и A9.</p>
+                                <a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/RU/Dannye/README.md">Описание раздела</a><br>
+                                <a href="./Dannye/Reference_List_Service_Areas_A9_A7_A8_France.pdf">Список зон отдыха и АЗС (PDF)</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3 font-monospace">
+                        <article class="card info-card h-100 shadow-sm">
+                            <div class="card-body p-4">
+                                <h3 class="h5">Методология</h3>
+                                <p>Как устроен анализ, какие у него ограничения и что ещё предстоит проверить.</p>
+                                <a href="https://icedux.art/RU/Metodologia/">Описание методологии</a><br>
+                                <a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/RU/Metodologia/Otkrytye-Voprosy-i-Gipotezy.md">Открытые вопросы и гипотезы</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3">
+                        <article class="card info-card h-100 shadow-sm">
+                            <div class="card-body p-4">
+                                <h3 class="h5">Переписка</h3>
+                                <p>Материалы общения с концессионерами, государственными и надзорными органами.</p>
+                                <a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/tree/Inicio/RU/Korrespondentsiya">Описание раздела</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-3">
+                        <article class="card info-card h-100 shadow-sm">
+                            <div class="card-body p-4">
+                                <h3 class="h5">Правовая база</h3>
+                                <p>Права пострадавших, подача заявления, право на переводчика и безопасные парковки для грузового транспорта.</p>
+                                <span class="text-secondary small">Раздел будет пополняться.</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section id="institutions" class="mb-5">
+                <h2 class="h3 section-title mb-4">Компетентные организации</h2>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body p-4">
+                                <h3 class="h5">ART</h3>
+                                <p>Французский орган, который регулирует транспорт и контролирует отдельные стороны работы транспортной инфраструктуры и концессий.</p>
+                                <a href="https://www.autorite-transports.fr" target="_blank" rel="noopener noreferrer">Сайт ART ↗</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body p-4">
+                                <h3 class="h5">DGITM</h3>
+                                <p>Генеральная дирекция Франции по инфраструктуре, транспорту и мобильности.</p>
+                                <a href="https://www.ecologie.gouv.fr/dgitm" target="_blank" rel="noopener noreferrer">Сайт DGITM ↗</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="contacts" class="card border-0 shadow-sm mb-4">
+                <div class="card-body p-4 p-lg-5">
+                    <h2 class="h3 section-title mb-4">Связаться и помочь</h2>
+                    <p>Если у вас есть проверяемые документы, фотографии, официальная переписка или полезная информация о безопасности на транспорте, напишите нам.</p>
+                    <p class="mb-1">Электронная почта: <a href="mailto:icedux@icloud.com">icedux@icloud.com</a></p>
+                    <p>WhatsApp: +33605610689</p>
+                    <p class="mb-0">Поддержка проекта добровольна и не влияет на независимость его материалов.</p>
+                </div>
+            </section>
+            <aside class="alert alert-light border mb-0">
+                <strong>Важно:</strong> опубликованные материалы носят информационный характер и не заменяют индивидуальную юридическую консультацию.
+            </aside>
+        </main>
+        <!-- PIE INSTITUCIONAL -->
+        <footer class="bg-dark text-white-50 py-4">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row
+                    justify-content-between align-items-center
+                    gap-4">
+                    <!-- Bloque izquierdo: Observatorio -->
+                    <div class="text-center text-md-start">
+                        <p class="mb-2">
+                    Observatorio Documental IceDux ·
+                    Mediterranean Corridor A9 · A7 · A8 </p>
+                        <a href="https://github.com/IceVeritas/IceVeritas-Data-TIR-FR/" target="_blank" rel="noopener noreferrer" aria-label="IceVeritas Data Repository" class="link-light link-opacity-50-hover
+                          link-underline-opacity-50">
+                    Documentación abierta · Fuentes públicas · Repositorio de investigación </a>
+                    </div>
+                    <!-- Bloque derecho: GigaVeritas -->
+                    <div class="text-center text-md-end">
+                        <p class="mb-2 small text-uppercase text-white">
+                    Documentación técnica y metodología
+                    de preservación digital </p>
+                        <a href="https://github.com/IceVeritas/GigaVeritas-Digital-Evidence-Framework" target="_blank" rel="noopener noreferrer" class="text-decoration-none" aria-label="Consultar el repositorio GigaVeritas Digital Evidence Framework en GitHub"> <strong class="link-light small">
+                        GigaVeritas Digital Evidence Framework </strong> <span class="link-light ms-1">
+                        ↗ GitHub </span> </a>
+                        <p class="small text-white-50 mt-2 mb-0">
+                    Desarrollado por IceVeritas ·
+                    Integridad y trazabilidad de evidencias digitales </p>
+                    </div>
+                </div>
             </div>
-          </article>
-        </div>
-        <div class="col-md-6 col-xl-3">
-          <article class="card info-card h-100 shadow-sm">
-            <div class="card-body p-4">
-              <h3 class="h5">Методология</h3>
-              <p>Как устроен анализ, какие у него ограничения и что ещё предстоит проверить.</p>
-              <a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/RU/Metodologia/README.md">Описание методологии</a><br>
-              <a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/blob/Inicio/RU/Metodologia/Otkrytye-Voprosy-i-Gipotezy.md">Открытые вопросы и гипотезы</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6 col-xl-3">
-          <article class="card info-card h-100 shadow-sm">
-            <div class="card-body p-4">
-              <h3 class="h5">Переписка</h3>
-              <p>Материалы общения с концессионерами, государственными и надзорными органами.</p>
-              <a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/tree/Inicio/RU/Korrespondentsiya">Описание раздела</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6 col-xl-3">
-          <article class="card info-card h-100 shadow-sm">
-            <div class="card-body p-4">
-              <h3 class="h5">Правовая база</h3>
-              <p>Права пострадавших, подача заявления, право на переводчика и безопасные парковки для грузового транспорта.</p>
-              <span class="text-secondary small">Раздел будет пополняться.</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="institutions" class="mb-5">
-      <h2 class="h3 section-title mb-4">Компетентные организации</h2>
-      <div class="row g-3">
-        <div class="col-md-6">
-          <div class="card h-100 border-0 shadow-sm"><div class="card-body p-4">
-            <h3 class="h5">ART</h3>
-            <p>Французский орган, который регулирует транспорт и контролирует отдельные стороны работы транспортной инфраструктуры и концессий.</p>
-            <a href="https://www.autorite-transports.fr" target="_blank" rel="noopener noreferrer">Сайт ART ↗</a>
-          </div></div>
-        </div>
-        <div class="col-md-6">
-          <div class="card h-100 border-0 shadow-sm"><div class="card-body p-4">
-            <h3 class="h5">DGITM</h3>
-            <p>Генеральная дирекция Франции по инфраструктуре, транспорту и мобильности.</p>
-            <a href="https://www.ecologie.gouv.fr/dgitm" target="_blank" rel="noopener noreferrer">Сайт DGITM ↗</a>
-          </div></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contacts" class="card border-0 shadow-sm mb-4">
-      <div class="card-body p-4 p-lg-5">
-        <h2 class="h3 section-title mb-4">Связаться и помочь</h2>
-        <p>Если у вас есть проверяемые документы, фотографии, официальная переписка или полезная информация о безопасности на транспорте, напишите нам.</p>
-        <p class="mb-1">Электронная почта: <a href="mailto:icedux@icloud.com">icedux@icloud.com</a></p>
-        <p>WhatsApp: +33605610689</p>
-        <p class="mb-0">Поддержка проекта добровольна и не влияет на независимость его материалов.</p>
-      </div>
-    </section>
-
-    <aside class="alert alert-light border mb-0">
-      <strong>Важно:</strong> опубликованные материалы носят информационный характер и не заменяют индивидуальную юридическую консультацию.
-    </aside>
-  </main>
-
-  <footer class="py-4 mt-5 bg-white">
-    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
-      <span>IceDux Documentary Observatory · A7 · A8 · A9</span>
-      <a href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/" target="_blank" rel="noopener noreferrer">Репозиторий проекта ↗</a>
-    </div>
-  </footer>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
 </html>
