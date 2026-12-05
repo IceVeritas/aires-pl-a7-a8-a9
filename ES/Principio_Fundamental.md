@@ -15,7 +15,7 @@ No pretendemos limitarnos a señalar incidentes de inseguridad en las áreas de 
 
 Pretendemos examinar su recurrencia, identificar las circunstancias en las que se producen, contrastar las respuestas ofrecidas y estudiar las obligaciones y competencias de los distintos actores implicados y responsables: sociedades concesionarias, organismos de supervisión, autoridades administrativas y cuerpos de seguridad del Estado.
 
-La finalidad es construir una base documental que permita formular preguntas concretas, exigir explicaciones fundamentadas y someter las actuaciones —o la falta de ellas— institucionales y profesionales al correspondiente escrutinio.
+La finalidad es construir una base documental que permita formular preguntas concretas, exigir explicaciones fundamentadas y someter las actuaciones, ( o la falta de tales ) institucionales y profesionales al correspondiente escrutinio.
 
 En este proceso, **GigaVeritas Digital Evidence Framework** aporta una dimensión esencial: el desarrollo de herramientas propias basadas en Python para preservar información, mantener su trazabilidad, verificar su integridad y facilitar su posterior análisis. La tecnología no sustituye al razonamiento ni determina las conclusiones; proporciona los medios para que la investigación pueda desarrollarse con continuidad, coherencia y un contundente rigor documental.
 
