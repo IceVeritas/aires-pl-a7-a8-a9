@@ -5,44 +5,69 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="Работни хипотези и проверяеми индикатори — IceVeritas">
         <title>Работни хипотези и проверяеми индикатори | IceVeritas</title>
-      <link href="../../assets/css/bootstrap.css" rel="stylesheet">
-<link href="../../assets/css/iceveritas.css" rel="stylesheet">
+        <link href="../../assets/css/bootstrap.css" rel="stylesheet">
+        <link href="../../assets/css/iceveritas.css" rel="stylesheet">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-
     </head>
     <body>
-                <header class="hero-header py-5 mb-5 border-bottom border-primary border-4">
-     <div class="container d-flex flex-column">
+        <header class="hero-header py-5 mb-5 border-bottom border-primary border-4">
+            <div class="container d-flex flex-column">
                 <!-- Selector de idioma -->
-           
                 <!-- Identidad del proyecto -->
                 <div class="row align-items-center">
-                            <div class="container font-monospace text-uppercase">
-                <a href="https://icedux.art"
-   class="d-inline-flex align-items-center gap-2 text-decoration-none">
-
-
-    <span class="ice-veritas-logo">    <img src="/assets/images/iceveritas_isotipo_transparente.png"
-         alt="IceVeritas"
-         width="38"
-         height="38"
-         class="flex-shrink-0">
-        IceVeritas Research Portal
-    </span>
-
-</a>
-        <div class="iso-reference-badge" aria-label="Референция към ISO/IEC 27037">
-            <div class="iso-title">ISO/IEC 27037 — МЕТОДОЛОГИЧНА РЕФЕРЕНЦИЯ</div>
-            <div class="iso-ref"><strong>Реф.:</strong> AUD-AUTOROUTES</div>
-            <div class="iso-operator"><strong>Концесионери:</strong> ASF · ESCOTA</div>
-        </div>
-    
-        <h1 class="display-6 py-3 font-monospace  text-uppercase mb-2">Работни хипотези и проверяеми индикатори</h1>
-        <p class="lead text-light font-monospace  mb-0 text-uppercase">НЕЗАВИСИМО ОБСЛЕДВАНЕ · ДОКУМЕНТИРАНЕ · АНАЛИЗ · A9 · A7 · A8</p>
-    </div>
-</header>
+                    <div class="container font-monospace text-uppercase">
+                        <a href="https://icedux.art" class="d-inline-flex align-items-center gap-2 text-decoration-none"> <span class="ice-veritas-logo"> <img src="/assets/images/iceveritas_isotipo_transparente.png" alt="IceVeritas" width="38" height="38" class="flex-shrink-0">
+        IceVeritas Research Portal </span> </a>
+                        <div class="iso-reference-badge" aria-label="Референция към ISO/IEC 27037">
+                            <div class="iso-title">ISO/IEC 27037 — МЕТОДОЛОГИЧНА РЕФЕРЕНЦИЯ</div>
+                            <div class="iso-ref">
+                                <strong>Реф.:</strong> AUD-AUTOROUTES
+                            </div>
+                            <div class="iso-operator">
+                                <strong>Концесионери:</strong> ASF · ESCOTA
+                            </div>
+                        </div>
+                        <h1 class="display-6 py-3 font-monospace  text-uppercase mb-2">Работни хипотези и проверяеми индикатори</h1>
+                        <p class="lead text-light font-monospace  mb-0 text-uppercase">НЕЗАВИСИМО ОБСЛЕДВАНЕ · ДОКУМЕНТИРАНЕ · АНАЛИЗ · A9 · A7 · A8</p>
+                    </div>
+                    <!-- Responsive navigation -->
+                    <nav class="navbar navbar-expand-lg navbar-dark p-0" aria-label="Основна навигация">
+                        <!-- Botón hamburguesa para móviles -->
+                        <button class="navbar-toggler rounded-0 border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Отвори менюто">
+                            <span class="navbar-toggler-icon"></span>
+                            <span class="ms-2 small">МЕНЮ</span>
+                        </button>
+                        <!-- Elementos del menú -->
+                        <div class="collapse navbar-collapse" id="mainNavigation">
+                            <ul class="navbar-nav gap-lg-3 mt-3 mt-lg-0">
+                                <li class="nav-item">
+                                    <a class="nav-link active" href="#home" title="Начална страница на проекта IceVeritas">
+                            Начало </a>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#research" id="researchDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Изследване </a>
+                                    <ul class="dropdown-menu rounded-0" aria-labelledby="researchDropdown">
+                                        <li>
+                                            <a class="dropdown-item" href="https://icedux.art/BG/Metodologia/" title="Методология на изследването">
+                Методология </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="https://github.com/IceVeritas/aires-pl-a7-a8-a9/tree/Inicio/BG" title="Публично хранилище с документирани данни и материали по проекта IceVeritas">
+                            Хранилище с данни </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#documentation" title="Документация, методология и правни материали">
+                            Документация </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+        </header>
         <main class="container mb-5">
             <section class="card shadow-sm border-0 mb-4">
                 <div class="card-body p-4">
@@ -191,9 +216,15 @@
                 <div class="card-body p-4">
                     <h2 class="h4 section-title mb-3">Методологични принципи и граници на анализа</h2>
                     <ol>
-                        <li><strong>Оценка на източниците по скала A–E.</strong> Съобщенията за инциденти, отзивите в Google Maps, Truckfly и park4night, публикациите в медиите и институционалната информация се разглеждат според източника, близостта на автора до събитието и възможността за проверка.</li>
-                        <li><strong>Сигналът не е доказан факт.</strong> Хипотеза, потребителски отзив или споменаване в публичен източник сами по себе си не доказват системен проблем и не установяват съдебна или договорна отговорност на концесионер.</li>
-                        <li><strong>Всеки запис се разглежда в контекст.</strong> Проверяват се дублирания и общи оплаквания, например за цени, пътни такси или глоби за скорост. Остават сведенията, свързани пряко със сигурността на водачите, превозните средства и товарите.</li>
+                        <li>
+                            <strong>Оценка на източниците по скала A–E.</strong> Съобщенията за инциденти, отзивите в Google Maps, Truckfly и park4night, публикациите в медиите и институционалната информация се разглеждат според източника, близостта на автора до събитието и възможността за проверка.
+                        </li>
+                        <li>
+                            <strong>Сигналът не е доказан факт.</strong> Хипотеза, потребителски отзив или споменаване в публичен източник сами по себе си не доказват системен проблем и не установяват съдебна или договорна отговорност на концесионер.
+                        </li>
+                        <li>
+                            <strong>Всеки запис се разглежда в контекст.</strong> Проверяват се дублирания и общи оплаквания, например за цени, пътни такси или глоби за скорост. Остават сведенията, свързани пряко със сигурността на водачите, превозните средства и товарите.
+                        </li>
                     </ol>
                     <p class="mb-0">Целта е наличните публични данни и документи да се съпоставят, възможните обяснения да се проверяват, а <strong>наблюдение</strong>, <strong>публичен сигнал</strong>, <strong>проверен факт</strong> и <strong>аналитична оценка</strong> да се разграничават ясно.</p>
                 </div>
@@ -204,12 +235,24 @@
                     <p><strong>IceVeritas</strong> използва специализирани софтуерни модули, разработени като част от бъдещия пакет <strong>GigaVeritas Suite</strong>. В това изследване те подпомагат систематизираното събиране, техническата проверка, документирането и запазването на цифрови материали, свързани с разглежданите сигнали и инциденти.</p>
                     <p>Подредените и запазени материали могат да подкрепят последващи запитвания, искания за информация и проследяване на институционални отговори. Самото наличие на такъв архив не доказва твърдение и не предрешава отговорността на която и да е страна.</p>
                     <ul>
-                        <li><a href="https://github.com/IceVeritas/GigaVeritas-Digital-Evidence-Framework/blob/main/solo_lectura.py" target="_blank" rel="noopener noreferrer">Solo Lectura V9.3</a> - извлича и структурира информация, обследва файлове, записва технически атрибути и изчислява SHA-256 хешове.</li>
-                        <li><a href="https://github.com/IceVeritas/GigaVeritas-Digital-Evidence-Framework/blob/main/time_stamp.py" target="_blank" rel="noopener noreferrer">Time Stamp V2.0.0</a> - открива и описва свързани цифрови файлове и създава JSON отчети за времевите им характеристики.</li>
-                        <li><a href="https://github.com/IceVeritas/GigaVeritas-Digital-Evidence-Framework/blob/main/forensic_core.py" target="_blank" rel="noopener noreferrer">Forensic Core 2.3.0</a> - валидира пътища, обхожда безопасно директории, проверява целостта на файлове и извлича технически метаданни.</li>
-                        <li><a href="https://github.com/IceVeritas/GigaVeritas-Digital-Evidence-Framework/blob/main/manifest.py" target="_blank" rel="noopener noreferrer">Manifest V2.0.1</a> - съпоставя резултатите, сравнява SHA-256 хешове и създава манифести, HTML отчети и документални справки.</li>
-                        <li><a href="https://github.com/IceVeritas/GigaVeritas-Digital-Evidence-Framework/blob/main/merkle_tree.py" target="_blank" rel="noopener noreferrer">Merkle Tree V1.0.0</a> - изгражда Merkle дърво, Merkle Root и доказателства за включване, за да може целостта на пакета да се провери отново.</li>
-                        <li><a href="https://github.com/IceVeritas/GigaVeritas-Digital-Evidence-Framework/blob/main/blockchain_anchor.py" target="_blank" rel="noopener noreferrer">Blockchain Anchor V1.1.0</a> - закрепва Merkle Root чрез OpenTimestamps и създава .ots разписка и JSON отчет с потвърдени и очакващи атестации.</li>
+                        <li>
+                            <a href="https://github.com/IceVeritas/GigaVeritas-Digital-Evidence-Framework/blob/main/solo_lectura.py" target="_blank" rel="noopener noreferrer">Solo Lectura V9.3</a> - извлича и структурира информация, обследва файлове, записва технически атрибути и изчислява SHA-256 хешове.
+                        </li>
+                        <li>
+                            <a href="https://github.com/IceVeritas/GigaVeritas-Digital-Evidence-Framework/blob/main/time_stamp.py" target="_blank" rel="noopener noreferrer">Time Stamp V2.0.0</a> - открива и описва свързани цифрови файлове и създава JSON отчети за времевите им характеристики.
+                        </li>
+                        <li>
+                            <a href="https://github.com/IceVeritas/GigaVeritas-Digital-Evidence-Framework/blob/main/forensic_core.py" target="_blank" rel="noopener noreferrer">Forensic Core 2.3.0</a> - валидира пътища, обхожда безопасно директории, проверява целостта на файлове и извлича технически метаданни.
+                        </li>
+                        <li>
+                            <a href="https://github.com/IceVeritas/GigaVeritas-Digital-Evidence-Framework/blob/main/manifest.py" target="_blank" rel="noopener noreferrer">Manifest V2.0.1</a> - съпоставя резултатите, сравнява SHA-256 хешове и създава манифести, HTML отчети и документални справки.
+                        </li>
+                        <li>
+                            <a href="https://github.com/IceVeritas/GigaVeritas-Digital-Evidence-Framework/blob/main/merkle_tree.py" target="_blank" rel="noopener noreferrer">Merkle Tree V1.0.0</a> - изгражда Merkle дърво, Merkle Root и доказателства за включване, за да може целостта на пакета да се провери отново.
+                        </li>
+                        <li>
+                            <a href="https://github.com/IceVeritas/GigaVeritas-Digital-Evidence-Framework/blob/main/blockchain_anchor.py" target="_blank" rel="noopener noreferrer">Blockchain Anchor V1.1.0</a> - закрепва Merkle Root чрез OpenTimestamps и създава .ots разписка и JSON отчет с потвърдени и очакващи атестации.
+                        </li>
                     </ul>
                     <h3 class="h6 fw-bold mt-4">Методологична референция и ограничения</h3>
                     <p>При проектирането и използването на процедурите са взети предвид принципи за идентифициране, събиране, придобиване и запазване на цифрови доказателства от международния стандарт <strong>ISO/IEC 27037:2012</strong>. Това е методологична отправна точка, а не твърдение за сертификация или пълно съответствие на софтуерните модули.</p>
@@ -224,6 +267,7 @@
                 <p class="mb-1">IceVeritas Research Portal</p>
                 <p class="mb-0">Независимо изследване · Документиране · Проверими публични източници</p>
             </div>
-        </footer>  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     </body>
 </html>
